@@ -4,8 +4,9 @@
 <p>
   Technology stacks and approach used:
   <ul>
-    <li>Windows Forms</li>
     <li>C#</li>
+    <li>Windows Forms</li>
+    <li>.NET 6.0</li>
   </ul>
 </p>
 
