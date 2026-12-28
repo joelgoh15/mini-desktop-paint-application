@@ -5,7 +5,7 @@
   Technology stacks and approach used:
   <ul>
     <li>C#</li>
-    <li>Windows Forms</li>
+    <li>Windows Forms Application</li>
     <li>.NET 6.0</li>
   </ul>
 </p>
